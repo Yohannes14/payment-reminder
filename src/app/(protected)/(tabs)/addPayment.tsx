@@ -2,10 +2,10 @@ import { StyleSheet } from 'react-native';
 
 import { Text, View } from '@/components/Themed';
 
-export default function SettingsScreen() {
+const AddPaymentScreen = () => {
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>Settings</Text>
+      <Text style={styles.title}>Add Payment</Text>
       <View
         style={styles.separator}
         lightColor="#eee"
@@ -13,8 +13,9 @@ export default function SettingsScreen() {
       />
     </View>
   );
-}
+};
 
+export default AddPaymentScreen;
 const styles = StyleSheet.create({
   container: {
     flex: 1,
